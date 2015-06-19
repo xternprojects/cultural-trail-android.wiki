@@ -6,3 +6,4 @@ Developers:
 * Sean Carter (cartersm)
 * Jasmine Herbert (jherbbb) (probably iOS)
 * Sean Phillips (phill117)
+* Tylor Garrett (garr741)
