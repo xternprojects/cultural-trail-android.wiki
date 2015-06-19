@@ -5,3 +5,4 @@ Developers:
 * Erin Leonhard (eeleonha) (both, probably iOS)
 * Sean Carter (cartersm)
 * Jasmine Herbert (jherbbb) (probably iOS)
+* Sean Phillips (phill117)
